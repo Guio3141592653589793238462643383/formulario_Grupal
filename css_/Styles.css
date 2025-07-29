@@ -1,0 +1,18 @@
+:root {
+    --color_pri: #c825e9;
+    --color_sec: #450053;
+}
+body{
+    background: linear-gradient(to right, var(--color_pri), var(--color_sec));
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+.contenedor {
+    max-width: 600px;
+    margin: auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
