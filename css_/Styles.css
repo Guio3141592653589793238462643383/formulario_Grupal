@@ -1,6 +1,8 @@
 :root {
     --color_pri: #c825e9;
     --color_sec: #450053;
+    --color_ter: #28c713;
+    --blanco: #ffffff;
 }
 body{
     background: linear-gradient(to right, var(--color_pri), var(--color_sec));
@@ -11,8 +13,34 @@ body{
 .contenedor {
     max-width: 600px;
     margin: auto;
-    background-color: #fff;
+    background-color: var(--blanco);
     padding: 20px;
     border-radius: 8px;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+input{
+        padding: 0.5rem 13.4rem;
+        border-radius: 6px;
+        border: 1px solid var(--color_sec);
+        text-align: center;
+
+}
+button {
+    padding: 0.5rem 18.5rem;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+     width: 48%;
+    margin-top: 10px;
+}
+
+button[type="submit"] {
+    background-color: var(--color_ter);
+    color: white;
+    margin-right: 4%;
+}
+h1 {
+    text-align: center;
+
 }
